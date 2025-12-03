@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Login</h2>
+    <form id="loginForm">
+        <label for="username">Usuário:</label>
+        <input  type="text" id="username" name = "username" placeholder="aqui seu usuario">
+        <label for="password">Senha</label>
+        <input type="password" id="password" name="password">
+        <button type="submit">entrar</button>
+
+    </form>
+</body>
+
+<h1 class="título"> BEM-VINDO AO NOSSO BLOG</h1>
+
+<img src= "pokemon.jpg " width="600px" height="600px">
+
+<script>
+    const LoginForm = document.getElementById('loginForm');
+
+    LoginForm.addEventListener('submit' , function(event) {
+     event.preventDefault();
+      const username = document.getElementById('username').value;
+      const password = document. getElementById('password').value;
+
+      const correctUsername = "admin";
+      const correctpassword = "1234";
+
+      if(username === correctUsername && password === correctpassword) {
+        alert('certo')
+        window.location.href = "AL.html";    
+    }
+     else {
+    alert('usuario ou senha incorretos');
+    document.getElementById('username').value='';
+    document.getElementById('password').value='';
+    document.getElementById('username').focus();
+
+   
+     }    
+})
+
+
+
+
+
+
+</script>
+
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
